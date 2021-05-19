@@ -38,7 +38,8 @@
   * When I'm on the /new-project page:
     * I want to post new questions relative to a specific region and purpose.
       * So that other users can view my projects and contribute donations. 
-* 
+* As a logged in user I would like to be able to edit projects I have created. 
+  * So that I can change project details if needed. 
 
 
 
