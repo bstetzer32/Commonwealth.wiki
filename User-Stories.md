@@ -32,17 +32,7 @@
 
 
 
-# Game-Ora
 
-## Creating New Questions
-
-* As a logged in user I want to be able to create new questions.
-  * When I'm on the /new-question page:
-    * I want to be able to write and submit game-related questions.
-     * So that other users can answer my questions.
-* As a logged in user I would like to be able to edit any question I have asked in the past.
-   * So that I can correct any mistakes I made.
-* As a logged in user I'd like to be able to delete any of the questions I have posted.
 
 
 
