@@ -32,14 +32,37 @@
 
 # Group Project
 
-## Creating New Projects
+## Creating/Updating Projects
 
-* As a logged in user I want to be able to create new projects. 
+* As a logged in user, I want to be able to create new projects. 
   * When I'm on the /new-project page:
     * I want to post new questions relative to a specific region and purpose.
       * So that other users can view my projects and contribute donations. 
-* As a logged in user I would like to be able to edit projects I have created. 
+* As a logged in user, I would like to be able to edit projects I have created. 
   * So that I can change project details if needed. 
+* As a logged in user, I would like to be able to delete project I have created. 
+  * So that projects can be canceled if needed. 
+
+## Viewing Projects
+
+* As a user, I would like to be able to view created projects.
+  * When I'm on a /project/:id page:
+    * I would like to be able to see information about the project cause and target donation goal.
+      * So that I can make an informed decision about my potential project donations.
+
+## Donating to Projects
+
+* As a logged in user, I would like to be able to donate to projects through the project's page. 
+  * So that I can contribute to various project causes.
+* As a logged in user, I would like to be able to see donation tiers determined by donation amounts. 
+  * So that I can feel a sense of accomplishment after donating to a cause. 
+* As a logged in user, I would like to have my donation funds returned to me if a project is canceled.
+  * So that my donations come back to me if project goals are not met within a desired timeframe. 
+
+## Categories
+
+* As a user, I would like to be able to view projects based on specified category. 
+  * When I 
 
 
 
