@@ -28,8 +28,6 @@
     * I want to be able to log out of my account and be redirected to the main landing page.
       * So that I can easily log out and keep my information secure.
 
-# Group Project
-
 ## Creating/Updating Projects
 
 * As a logged in user, I want to be able to create new projects. 
