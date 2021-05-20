@@ -62,7 +62,13 @@
 ## Categories
 
 * As a user, I would like to be able to view projects based on specified category. 
-  * When I 
+  * So that I can see a more specific range of projects. 
+
+## Search
+
+* As a user, I would like to be able to search for projects.
+  * So that I can view a narrow list of projects that contain the search input in the project title or info. 
+
 
 
 
