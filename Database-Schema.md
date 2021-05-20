@@ -1,1 +1,1 @@
-as
+<a href="https://ibb.co/stWdpMp"><img src="https://i.ibb.co/b7bMj8j/database-schema.png" alt="database-schema" border="0"></a>
