@@ -15,7 +15,7 @@ This single-page React app uses the following API routes within its React-Redux 
   + ```GET /api/projects/:id``` - View project
   + ```PUT /api/projects/:id``` - Update project
   + ```POST /api/projects/:id/donations``` - Donate to project
-  + ```POST /api/projects/:id/cancel``` - Cancel project
+  + ```PUT /api/projects/:id/cancel``` - Cancel project
   + ```DELETE /api/projects/:id/donations/:id``` - Delete Donation if project cancelled
 
 ## Search
