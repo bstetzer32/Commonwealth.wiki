@@ -1,10 +1,13 @@
 # API Routes
 This single-page React app uses the following API routes within its React-Redux store to manage interactions with the backend to allow for dynamically updated content while still maintaining a refresh-less experience.
 
-## Users
-  + ```POST /api/users``` - Submit account creation form
-  + ```PUT /api/users``` - Update account info
-  + ```POST /api/users/login``` - Login to account
+## User Authorization
+  + ```GET /api/auth``` - Authorize user
+  + ```PUT /api/auth``` - Update user account info
+  + ```POST /api/auth/login``` - Login to account
+  + ```GET /api/auth/logout``` - Logout of account
+  + ```POST /api/auth/signup``` - Sign up for account 
+  + ```GET /api/auth/unauthorized``` - Flask-login authentication failure
 
 ## Regions
   + ```GET /api/regions``` - Load regions for menu display
